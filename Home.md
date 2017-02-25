@@ -1,5 +1,7 @@
 #TS viewer for Amazon Cloud Drive
 
+![logo](wiki/images/logo_TSvACD.png)
+
 Amazon Driveに保存した動画や音楽ファイルをストリーミング再生するソフト。
 20分制限に関係なくダウンロードしながら再生できます。
 再生できる形式はFFmpegがデコードできる形式ですので、一般的なフォーマットにはすべて対応しています。
@@ -14,3 +16,8 @@ AES-256 CTR modeまたはCBC mode([CarotDAV](http://www.rei.to/carotdav.html "Carot
 コマンドラインからアップロードできますので、バッチジョブで上げることも可能です。
 ローカルとリモートのフォルダを指定して、一致しているかどうかチェックする機能があります。
 正常にダウンロードできるかテストできます。
+
+##スクリーンショット
+![main window](wiki/images/main.jpg)
+![CUI mode](wiki/images/cmd.jpg)
+
